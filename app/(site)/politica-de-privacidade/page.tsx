@@ -18,7 +18,7 @@ export default function PrivacidadePage() {
   return (
     <>
       <Breadcrumbs items={[{ name: "Política de privacidade", path }]} />
-      <article className="mx-auto max-w-3xl px-4 py-8 text-slate-700 md:py-12 [&_h2]:mt-8 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-brand-900 [&_li]:mt-1 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-5">
+      <article className="mx-auto max-w-3xl px-4 pt-8 pb-16 text-slate-700 md:pt-12 md:pb-20 [&_h2]:mt-8 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-brand-900 [&_li]:mt-1 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-5">
         <h1 className="text-3xl font-bold text-brand-900">Política de privacidade</h1>
         <p>Última atualização: {updatedAt}.</p>
 

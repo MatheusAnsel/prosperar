@@ -153,6 +153,11 @@ export const brandLabel = company.isAuthorized
   ? "Assistência técnica autorizada Electrolux"
   : "Assistência técnica para Electrolux";
 
+/** "Assistência técnica..." → "assistência técnica..." sem rebaixar nomes próprios. */
+export function lowerFirst(text: string): string {
+  return text.charAt(0).toLowerCase() + text.slice(1);
+}
+
 export const fullAddress = `${company.address.street}, ${company.address.neighborhood}, ${company.address.city}/${company.address.state}, CEP ${company.address.postalCode}`;
 
 export const mapsQuery = encodeURIComponent(

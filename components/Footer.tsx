@@ -7,7 +7,7 @@ import { formatOpeningHours } from "@/lib/hours";
 export function Footer() {
   const hours = formatOpeningHours();
   return (
-    <footer className="mt-16 bg-brand-900 text-brand-100">
+    <footer className="bg-brand-900 text-brand-100">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-3">
         <div>
           <p className="text-lg font-bold text-white">{company.name}</p>

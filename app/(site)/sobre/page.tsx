@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Section } from "@/components/Section";
 import { Differentials } from "@/components/Differentials";
 import { CtaBand } from "@/components/CtaBand";
-import { company, brandLabel, fullAddress } from "@/lib/company";
+import { company, brandLabel, fullAddress, lowerFirst } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
 import { MediaPanel } from "@/components/MediaPanel";
 
@@ -11,7 +11,7 @@ const path = "/sobre";
 
 export const metadata: Metadata = pageMetadata({
   title: "Sobre a Prosperar Refrigeração",
-  description: `${company.name}: ${brandLabel.toLowerCase()} em Parada de Lucas, Rio de Janeiro, desde ${company.foundingYear}. CNPJ ${company.cnpj}.`,
+  description: `${company.name}: ${lowerFirst(brandLabel)} em Parada de Lucas, Rio de Janeiro, desde ${company.foundingYear}. CNPJ ${company.cnpj}.`,
   path,
 });
 
@@ -25,7 +25,7 @@ export default function SobrePage() {
           <div className="prose-p mt-4 text-lg text-slate-700">
             <p>
               A {company.name} atua desde {company.foundingYear} com conserto de eletrodomésticos e refrigeração na Zona
-              Norte do Rio de Janeiro. Somos {brandLabel.toLowerCase()}, com loja em {company.address.neighborhood}.
+              Norte do Rio de Janeiro. Somos {lowerFirst(brandLabel)}, com loja em {company.address.neighborhood}.
             </p>
             <p>
               Atendemos na loja e em domicílio: geladeira, freezer, máquina de lavar, lava e seca, micro-ondas e
@@ -48,7 +48,7 @@ export default function SobrePage() {
       </Section>
 
       <Section title="Dados da empresa">
-        <dl className="grid max-w-3xl gap-4 sm:grid-cols-2">
+        <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             ["Razão social", company.legalName],
             ["CNPJ", company.cnpj],
