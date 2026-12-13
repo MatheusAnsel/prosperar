@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { company, brandLabel } from "@/lib/company";
+import { company } from "@/lib/company";
 import { services } from "@/content/services";
 import { PhoneLink } from "./PhoneLink";
+import { Logo } from "./Logo";
 
 const links = [
   { href: "/garantia-electrolux", label: "Garantia" },
@@ -12,11 +13,10 @@ const links = [
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
-        <Link href="/" className="flex flex-col leading-tight">
-          <span className="text-xl whitespace-nowrap text-brand-900 sm:text-2xl">{company.name}</span>
-          <span className="hidden text-xs text-slate-600 sm:block">{brandLabel}</span>
+        <Link href="/" aria-label={`${company.name}, página inicial`} className="flex min-h-11 items-center">
+          <Logo />
         </Link>
         <nav aria-label="Principal" className="hidden items-center gap-5 text-sm font-medium text-slate-700 lg:flex">
           <details className="group relative">
@@ -37,18 +37,18 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <PhoneLink className="shrink-0 rounded-lg bg-brand-700 px-3 py-2 text-sm font-semibold whitespace-nowrap text-white hover:bg-brand-800" />
+        <PhoneLink className="btn btn-ghost min-h-11 shrink-0 px-4 text-sm" />
       </div>
       <nav aria-label="Serviços" className="border-t border-slate-100 lg:hidden">
-        <ul className="mx-auto flex max-w-6xl gap-4 overflow-x-auto px-4 py-2 text-sm whitespace-nowrap text-slate-700">
+        <ul className="mx-auto flex max-w-6xl gap-5 overflow-x-auto px-4 text-sm whitespace-nowrap text-slate-700">
           {services.map((s) => (
             <li key={s.slug}>
-              <Link href={`/servicos/${s.slug}`}>{s.name}</Link>
+              <Link href={`/servicos/${s.slug}`} className="inline-flex min-h-11 items-center">{s.name}</Link>
             </li>
           ))}
           {links.map((l) => (
             <li key={l.href}>
-              <Link href={l.href}>{l.label}</Link>
+              <Link href={l.href} className="inline-flex min-h-11 items-center">{l.label}</Link>
             </li>
           ))}
         </ul>

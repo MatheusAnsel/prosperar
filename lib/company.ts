@@ -90,6 +90,14 @@ export const company = {
    */
   googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJNbEntzJ7mQARhV_GzXFnI88",
 
+  /**
+   * Arquivos oficiais de marca de terceiros. Electrolux: só o arquivo do kit de autorizadas,
+   * usado como selo conforme o manual. null = "Autorizada Electrolux" em texto.
+   */
+  brandAssets: {
+    electroluxLogo: null as null | { src: string; width: number; height: number },
+  },
+
   brands: {
     primary: "Electrolux",
     /**
