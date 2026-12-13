@@ -37,7 +37,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <PhoneLink className="rounded-lg bg-brand-700 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-800" />
+        <PhoneLink className="shrink-0 rounded-lg bg-brand-700 px-3 py-2 text-sm font-semibold whitespace-nowrap text-white hover:bg-brand-800" />
       </div>
       <nav aria-label="Serviços" className="border-t border-slate-100 lg:hidden">
         <ul className="mx-auto flex max-w-6xl gap-4 overflow-x-auto px-4 py-2 text-sm whitespace-nowrap text-slate-700">
