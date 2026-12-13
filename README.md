@@ -99,7 +99,7 @@ Por que Vercel: as rotas `/api` e o middleware rodam nativamente. Na Cloudflare 
 
 - JSON-LD: `HVACBusiness` (NAP de `lib/company.ts`) em todas as páginas, `Service` por serviço, `BreadcrumbList`, `FAQPage`.
 - Metadata, Open Graph e canonical por rota (`lib/metadata.ts`), `sitemap.xml`, `robots.txt`, imagem OG gerada.
-- Lighthouse mobile (build local, 13/12/2026, visual novo com fotos): Home 97, Conserto de geladeira 97, Contato 99, Peças 98, Sobre 100 em performance; 100 em acessibilidade, boas práticas e SEO.
+- Lighthouse mobile (build local, 13/12/2026, redesign): Home 99, Conserto de geladeira 99, Contato 100, Peças 99, Sobre 100 em performance; 100 em acessibilidade, boas práticas e SEO; LCP ≤ 1,4 s e CLS 0.
 
 ## Scripts
 
