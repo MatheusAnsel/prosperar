@@ -7,13 +7,19 @@ export function HowItWorks() {
     { title: "Você aprova", text: "Passamos o defeito encontrado e o orçamento antes de qualquer serviço." },
     { title: "Conserto", text: "Reparo com peças originais e o aparelho funcionando de novo." },
   ];
+  // Timeline: vertical no mobile (linha à esquerda), horizontal no desktop (linha atrás dos círculos).
   return (
-    <ol className="grid gap-8 md:grid-cols-4 md:gap-6">
+    <ol className="relative grid gap-8 md:grid-cols-4 md:gap-6">
+      <span aria-hidden="true" className="absolute top-5 bottom-5 left-5 w-0.5 bg-line md:top-5 md:right-[12.5%] md:bottom-auto md:left-[12.5%] md:h-0.5 md:w-auto" />
       {steps.map((s, i) => (
-        <li key={s.title} className="border-t-4 border-brand-700 pt-4">
-          <span className="block text-5xl text-brand-700" aria-hidden="true">{i + 1}</span>
-          <h3 className="mt-2 text-lg font-bold text-brand-900">{s.title}</h3>
-          <p className="mt-1 text-slate-700">{s.text}</p>
+        <li key={s.title} className="relative flex gap-4 md:flex-col md:items-center md:text-center">
+          <span className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary font-display text-base text-white ring-8 ring-surface">
+            {i + 1}
+          </span>
+          <div>
+            <h3 className="text-step-1 text-navy md:mt-4">{s.title}</h3>
+            <p className="mt-1 text-muted">{s.text}</p>
+          </div>
         </li>
       ))}
     </ol>
