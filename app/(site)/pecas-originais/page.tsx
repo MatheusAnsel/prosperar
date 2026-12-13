@@ -7,7 +7,7 @@ import { CtaWhatsApp } from "@/components/CtaWhatsApp";
 import { company, fullAddress } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
 import type { Faq } from "@/content/types";
-import { PartFormSlot } from "./PartFormSlot";
+import { PartForm } from "@/components/forms/PartForm";
 
 const path = "/pecas-originais";
 
@@ -68,7 +68,7 @@ export default function PecasPage() {
       </section>
 
       <Section id="pedido-de-peca" title="Pedir orçamento de peça" tone="muted">
-        <PartFormSlot />
+        <PartForm />
       </Section>
 
       <Section title="Perguntas frequentes">

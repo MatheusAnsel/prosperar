@@ -1,25 +1,23 @@
 import { z } from "zod";
 
-export const MAX_PHOTO_BYTES = 4 * 1024 * 1024; // limite de corpo da Vercel é 4,5 MB
-export const PHOTO_TYPES = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"] as const;
+import { MAX_PHOTO_BYTES, PHOTO_TYPES, appliances } from "./form-constants";
 
 const digits = (v: string) => v.replace(/\D/g, "");
 
 /** Aceita (21) 99999-9999, 21999999999, +55 21 99999-9999. Guarda só dígitos com DDD, sem 55. */
 export const whatsappSchema = z
-  .string()
+  .string({ error: "Informe um WhatsApp válido com DDD." })
   .trim()
   .transform(digits)
   .transform((v) => (v.length > 11 && v.startsWith("55") ? v.slice(2) : v))
   .refine((v) => /^[1-9]{2}9?\d{8}$/.test(v), "Informe um WhatsApp válido com DDD.");
 
 const text = (min: number, max: number, label: string) =>
-  z.string().trim().min(min, `${label}: preencha este campo.`).max(max, `${label}: texto muito longo.`);
+  z.string({ error: `${label}: preencha este campo.` }).trim().min(min, `${label}: preencha este campo.`).max(max, `${label}: texto muito longo.`);
 
 const consent = z.literal("on", { error: "É preciso aceitar a política de privacidade." });
 const sourcePage = z.string().trim().max(200).regex(/^\/[\w\-/]*$/).optional().catch(undefined);
 
-export const appliances = ["Geladeira", "Freezer", "Máquina de lavar", "Lava e seca", "Micro-ondas", "Ar-condicionado", "Outro"] as const;
 
 export const leadSchema = z.object({
   name: text(2, 120, "Nome"),
@@ -53,12 +51,3 @@ export function validatePhoto(file: File | null, required: boolean): string | nu
   return null;
 }
 
-export const statuses = ["novo", "contatado", "agendado", "concluido", "perdido"] as const;
-export type Status = (typeof statuses)[number];
-export const statusLabels: Record<Status, string> = {
-  novo: "Novo",
-  contatado: "Contatado",
-  agendado: "Agendado",
-  concluido: "Concluído",
-  perdido: "Perdido",
-};

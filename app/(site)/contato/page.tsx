@@ -7,7 +7,7 @@ import { MapEmbed } from "@/components/MapEmbed";
 import { company, fullAddress } from "@/lib/company";
 import { formatOpeningHours } from "@/lib/hours";
 import { pageMetadata } from "@/lib/metadata";
-import { LeadFormSlot } from "./LeadFormSlot";
+import { LeadForm } from "@/components/forms/LeadForm";
 
 const path = "/contato";
 
@@ -63,7 +63,7 @@ export default function ContatoPage() {
       </section>
 
       <Section id="orcamento" title="Pedir orçamento" subtitle="Preencha e retornamos pelo WhatsApp." tone="muted">
-        <LeadFormSlot />
+        <LeadForm />
       </Section>
     </>
   );
