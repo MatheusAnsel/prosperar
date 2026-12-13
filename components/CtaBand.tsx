@@ -5,7 +5,7 @@ export function CtaBand({ origin, subject, title = "Precisa de conserto? Peça s
   return (
     <section className="bg-brand-700 text-white">
       <div className="mx-auto flex max-w-6xl flex-col items-start gap-5 px-4 py-10 md:flex-row md:items-center md:justify-between">
-        <p className="text-xl font-bold md:text-2xl">{title}</p>
+        <p className="font-display text-3xl md:text-4xl">{title}</p>
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <CtaWhatsApp origin={origin} subject={subject} variant="light" />
           <PhoneLink className="justify-center rounded-lg border border-white/50 px-5 py-3 font-semibold hover:bg-white/10" />

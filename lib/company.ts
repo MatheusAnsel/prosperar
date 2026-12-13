@@ -140,8 +140,8 @@ export const company = {
    * Nada de imagens do Google ou do fabricante.
    */
   photos: {
-    storefront: null as string | null, // ex.: "/images/loja-fachada.jpg"
-    team: null as string | null, // ex.: "/images/equipe.jpg"
+    storefront: "/images/loja-fachada.jpg" as string | null, // fachada, foto do dono no perfil do Google
+    team: "/images/equipe.jpg" as string | null, // equipe na loja, foto do dono no perfil do Google
     parts: null as string | null, // ex.: "/images/pecas-balcao.jpg"
   },
 

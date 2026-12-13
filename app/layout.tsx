@@ -4,12 +4,14 @@ import { company, brandLabel } from "@/lib/company";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Inter variável (subset latin, OFL) servida localmente: build sem depender da rede.
-const inter = localFont({
-  src: "./fonts/inter-latin-wght.woff2",
+// Archivo variável (pesos e larguras, subset latin, OFL), servida localmente.
+// Títulos em largura estreita: cara de letreiro de loja e placa de eletrodoméstico.
+const archivo = localFont({
+  src: "./fonts/archivo-latin-variable.woff2",
   weight: "100 900",
-  variable: "--font-inter",
+  variable: "--font-archivo",
   display: "swap",
+  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
 });
 
 export const metadata: Metadata = {
@@ -33,7 +35,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={inter.variable}>
+    <html lang="pt-BR" className={archivo.variable}>
       <body className="font-sans">{children}</body>
     </html>
   );

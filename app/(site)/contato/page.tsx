@@ -24,7 +24,7 @@ export default function ContatoPage() {
       <Breadcrumbs items={[{ name: "Contato", path }]} />
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-8 md:grid-cols-2 md:py-12">
         <div>
-          <h1 className="text-3xl leading-tight font-bold text-brand-900 md:text-4xl">Contato e orçamento</h1>
+          <h1 className="font-display text-4xl text-brand-900 md:text-6xl">Contato e orçamento</h1>
           <dl className="mt-6 space-y-4 text-slate-700">
             <div>
               <dt className="text-sm text-slate-600">Endereço</dt>

@@ -42,8 +42,8 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
       <Breadcrumbs items={[{ name: service.serviceType, path }]} />
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-8 md:grid-cols-2 md:py-12">
         <div>
-          <p className="text-sm font-semibold tracking-wide text-brand-700 uppercase">{brandLabel}</p>
-          <h1 className="mt-2 text-3xl leading-tight font-bold text-brand-900 md:text-4xl">{service.h1}</h1>
+          <p className="inline-block rounded-sm bg-tag px-2.5 py-1 text-sm font-bold text-brand-900">{brandLabel}</p>
+          <h1 className="mt-4 font-display text-4xl text-brand-900 md:text-6xl">{service.h1}</h1>
           <div className="prose-p mt-4 text-lg text-slate-700">
             {service.intro.map((p) => (
               <p key={p}>{p}</p>
@@ -64,11 +64,11 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
       </section>
 
       <Section title="Sintomas comuns" tone="muted">
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
           {service.symptoms.map((s) => (
-            <li key={s.title} className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
-              <h3 className="font-semibold text-brand-900">{s.title}</h3>
-              <p className="mt-2 text-sm text-slate-700">{s.text}</p>
+            <li key={s.title} className="border-t-2 border-brand-700 pt-3">
+              <h3 className="text-lg font-bold text-brand-900">{s.title}</h3>
+              <p className="mt-1 text-slate-700">{s.text}</p>
             </li>
           ))}
         </ul>

@@ -8,12 +8,12 @@ export function HowItWorks() {
     { title: "Conserto", text: "Reparo com peças originais e o aparelho funcionando de novo." },
   ];
   return (
-    <ol className="grid gap-4 md:grid-cols-4">
+    <ol className="grid gap-8 md:grid-cols-4 md:gap-6">
       {steps.map((s, i) => (
-        <li key={s.title} className="relative rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-700 text-sm font-bold text-white">{i + 1}</span>
-          <h3 className="mt-4 font-semibold text-brand-900">{s.title}</h3>
-          <p className="mt-1 text-sm text-slate-600">{s.text}</p>
+        <li key={s.title} className="border-t-4 border-brand-700 pt-4">
+          <span className="font-display block text-5xl text-brand-700" aria-hidden="true">{i + 1}</span>
+          <h3 className="mt-2 text-lg font-bold text-brand-900">{s.title}</h3>
+          <p className="mt-1 text-slate-700">{s.text}</p>
         </li>
       ))}
     </ol>

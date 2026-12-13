@@ -21,7 +21,7 @@ export default function SobrePage() {
       <Breadcrumbs items={[{ name: "Sobre", path }]} />
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-8 md:grid-cols-2 md:py-12">
         <div>
-          <h1 className="text-3xl leading-tight font-bold text-brand-900 md:text-4xl">Sobre a {company.name}</h1>
+          <h1 className="font-display text-4xl text-brand-900 md:text-6xl">Sobre a {company.name}</h1>
           <div className="prose-p mt-4 text-lg text-slate-700">
             <p>
               A {company.name} atua desde {company.foundingYear} com conserto de eletrodomésticos e refrigeração na Zona

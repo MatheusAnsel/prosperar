@@ -31,10 +31,10 @@ Procure no código com: `grep -rn "\[PREENCHER\]\|\[CONFIRMAR\]" lib content app
 
 ## Fotos (public/images)
 Sem foto, o site mostra uma arte gráfica no lugar (nada de placeholder visível). Para cada foto real (JPG 1200x800, 3:2):
-- [ ] Fachada: `public/images/loja-fachada.jpg` e `photos.storefront` em `lib/company.ts` (também vai para o schema)
-- [ ] Equipe: `public/images/equipe.jpg` e `photos.team`
-- [ ] Balcão de peças: `public/images/pecas-balcao.jpg` e `photos.parts`
-- [ ] Serviços: `public/images/servico-<slug>.jpg` e descomentar `photo` em `content/services/<slug>.ts`
+- [x] Fachada: `public/images/loja-fachada.jpg` (foto do dono no perfil do Google, recortada em 3:2)
+- [x] Equipe: `public/images/equipe.jpg` (foto do dono no perfil do Google)
+- [ ] Balcão de peças: `public/images/pecas-balcao.jpg` e `photos.parts` — o perfil só tem foto do estoque de caixas, não do balcão
+- [ ] Serviços: `public/images/servico-<slug>.jpg` e descomentar `photo` em `content/services/<slug>.ts` — a única foto de técnico trabalhando é vertical e de baixa resolução
 
 ## Validação
 - [x] Endereço e telefone iguais ao perfil do Google (12/12/2026).

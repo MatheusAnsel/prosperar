@@ -36,7 +36,7 @@ export default async function NeighborhoodPage({ params }: { params: Promise<Par
     <>
       <Breadcrumbs items={[{ name: `Atendimento em ${n.name}`, path }]} />
       <section className="mx-auto max-w-6xl px-4 py-8 md:py-12">
-        <h1 className="text-3xl leading-tight font-bold text-brand-900 md:text-4xl">{n.h1}</h1>
+        <h1 className="font-display text-4xl text-brand-900 md:text-6xl">{n.h1}</h1>
         <div className="prose-p mt-4 max-w-3xl text-lg text-slate-700">
           {n.body.map((p) => (
             <p key={p}>{p}</p>

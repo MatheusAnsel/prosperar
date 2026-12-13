@@ -11,6 +11,7 @@ import { FAQ } from "@/components/FAQ";
 import { CtaBand } from "@/components/CtaBand";
 import { TrustBar } from "@/components/TrustBar";
 import { HowItWorks } from "@/components/HowItWorks";
+import { TeamBand } from "@/components/TeamBand";
 import { company, brandLabel } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
 import type { Faq } from "@/content/types";
@@ -65,10 +66,12 @@ export default function HomePage() {
         <HowItWorks />
       </Section>
 
+      <TeamBand />
+
       <Section title="Marcas">
         <div className="grid gap-6 md:grid-cols-2">
           <BrandStrip />
-          <div className="rounded-xl border border-slate-200 bg-white p-6">
+          <div className="rounded-md border-l-4 border-tag bg-brand-50 p-6">
             <h3 className="font-semibold text-brand-900">Aparelho na garantia de fábrica?</h3>
             <p className="mt-2 text-slate-700">
               Produto Electrolux dentro da garantia deve ter o chamado aberto pelo canal oficial da Electrolux. Fora da

@@ -45,8 +45,8 @@ export default function GarantiaPage() {
     <>
       <Breadcrumbs items={[{ name: "Garantia Electrolux", path }]} />
       <section className="mx-auto max-w-4xl px-4 py-8 md:py-12">
-        <p className="text-sm font-semibold tracking-wide text-brand-700 uppercase">{brandLabel}</p>
-        <h1 className="mt-2 text-3xl leading-tight font-bold text-brand-900 md:text-4xl">
+        <p className="inline-block rounded-sm bg-tag px-2.5 py-1 text-sm font-bold text-brand-900">{brandLabel}</p>
+        <h1 className="mt-4 font-display text-4xl text-brand-900 md:text-6xl">
           Garantia Electrolux: como acionar a assistência técnica
         </h1>
         <p className="mt-4 text-lg text-slate-700">
