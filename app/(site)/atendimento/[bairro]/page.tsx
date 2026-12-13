@@ -65,7 +65,7 @@ export default async function NeighborhoodPage({ params }: { params: Promise<Par
         </div>
       </section>
       <Section title="Serviços" tone="muted">
-        <ServiceGrid />
+        <ServiceGrid origin={`/atendimento/${n.slug}`} />
       </Section>
       {n.faq.length > 0 && (
         <Section title="Perguntas frequentes">

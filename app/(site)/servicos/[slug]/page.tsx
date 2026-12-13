@@ -104,7 +104,7 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
       </Section>
 
       <Section title="Outros serviços">
-        <ServiceGrid exclude={service.slug} />
+        <ServiceGrid exclude={service.slug} origin={`/servicos/${service.slug}`} />
       </Section>
 
       <CtaBand origin={path} subject={service.serviceType} />
