@@ -1,23 +1,55 @@
 @import "tailwindcss";
 
 /*
- * Paleta tirada da própria loja: azul da parede e do letreiro, gelo de geladeira,
- * tinta escura do uniforme e o amarelo das etiquetas de serviço (só em destaque pontual).
- * Os nomes brand-* seguem os mesmos para não quebrar os componentes.
+ * Tokens. Contraste AA conferido sobre --bg:
+ * --text 17,8:1 · --muted 7,6:1 · --primary 6,7:1 · branco sobre --wa 5,0:1 · --navy sobre --accent 8,9:1.
  */
+:root {
+  --bg: #ffffff;
+  --surface: #f4f7fb;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #dce3ee;
+  --navy: #0e1b3d;
+  --primary: #1d4ed8;
+  --primary-hover: #1e40af;
+  --wa: #15803d;
+  --wa-hover: #166534;
+  --accent: #f59e0b;
+  --radius-sm: 8px;
+  --radius-lg: 20px;
+  --shadow-soft: 0 1px 2px rgb(14 27 61 / 0.06), 0 12px 32px -12px rgb(14 27 61 / 0.25);
+}
+
 @theme {
-  --color-brand-50: #eef3f8;   /* gelo */
-  --color-brand-100: #dbe5f1;
-  --color-brand-200: #b4c6e6;
-  --color-brand-600: #2c55c9;
-  --color-brand-700: #2347b5;  /* azul da parede */
-  --color-brand-800: #1a3488;
-  --color-brand-900: #0e1b3d;  /* tinta */
-  --color-tag: #f2c230;        /* etiqueta de serviço */
-  --color-wa: #15803d;
-  --color-wa-dark: #166534;
-  --color-accent: #f2c230;
-  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--border);
+  --color-navy: var(--navy);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent: var(--accent);
+  --color-tag: var(--accent);
+  --color-wa: var(--wa);
+  --color-wa-dark: var(--wa-hover);
+  /* Escala antiga mantida para os componentes que ainda a usam. */
+  --color-brand-50: #f4f7fb;
+  --color-brand-100: #dbe5f3;
+  --color-brand-200: #b8c8e6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e3a8a;
+  --color-brand-900: #0e1b3d;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-display), var(--font-body), ui-sans-serif, sans-serif;
+  /* Escala modular 1,25 a partir de 16 px. */
+  --text-step-1: 1.25rem;
+  --text-step-2: 1.5625rem;
+  --text-step-3: 1.953rem;
+  --text-step-4: 2.441rem;
+  --text-step-5: 3.052rem;
 }
 
 html {
@@ -25,28 +57,93 @@ html {
 }
 
 body {
-  @apply bg-white text-slate-800 antialiased;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Títulos: Archivo estreita e pesada. */
-.font-display {
-  font-stretch: 72%;
+h1,
+h2,
+h3,
+.{
+  font-family: var(--font-heading);
   font-weight: 800;
-  letter-spacing: -0.01em;
-  line-height: 0.98;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+h3 {
+  font-weight: 700;
+}
+
+/* H1 fluido: 2 a 3 linhas no desktop, sem estourar no mobile. */
+.h1-fluid {
+  font-size: clamp(2rem, 1.35rem + 2.4vw, 3.052rem);
+  max-width: 22ch;
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-brand-600);
-  outline-offset: 2px;
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .prose-p p + p {
   margin-top: 1rem;
 }
 
+/* Reveal: só age quando o JS marcou o elemento; sem JS, tudo visível. */
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.reveal-in {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+/* FAQ: altura animada sem layout shift fora do item. */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.25s ease;
+}
+details[open] .faq-panel {
+  grid-template-rows: 1fr;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Botões: altura 48 px (alvo de toque ≥ 44), texto nunca quebra. */
+@layer components {
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg px-6 font-semibold whitespace-nowrap transition-colors;
+  }
+  .btn-wa {
+    @apply bg-wa text-white shadow-sm hover:bg-wa-dark;
+  }
+  .btn-ghost {
+    @apply border border-line bg-white text-navy hover:border-primary hover:text-primary;
+  }
+  .btn-ghost-dark {
+    @apply border border-white/40 text-white hover:bg-white/10;
+  }
+  .btn-light {
+    @apply bg-white text-navy hover:bg-surface;
   }
 }

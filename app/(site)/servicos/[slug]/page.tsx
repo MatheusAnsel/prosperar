@@ -43,7 +43,7 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-8 md:grid-cols-2 md:py-12">
         <div>
           <p className="inline-block rounded-sm bg-tag px-2.5 py-1 text-sm font-bold text-brand-900">{brandLabel}</p>
-          <h1 className="mt-4 font-display text-4xl text-brand-900 md:text-6xl">{service.h1}</h1>
+          <h1 className="mt-4 h1-fluid text-navy">{service.h1}</h1>
           <div className="prose-p mt-4 text-lg text-slate-700">
             {service.intro.map((p) => (
               <p key={p}>{p}</p>
@@ -51,7 +51,7 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
           </div>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
             <CtaWhatsApp origin={path} subject={service.serviceType} />
-            <PhoneLink className="justify-center rounded-lg border border-brand-700 px-5 py-3 font-semibold text-brand-700 hover:bg-brand-50" />
+            <PhoneLink className="btn btn-ghost" />
           </div>
         </div>
         <MediaPanel

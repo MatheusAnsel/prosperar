@@ -8,7 +8,7 @@ export function TeamBand() {
     <section className="bg-brand-900 text-white">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 md:grid-cols-[1fr_1.3fr] md:items-center">
         <div>
-          <h2 className="font-display text-3xl md:text-5xl">Quem atende você</h2>
+          <h2 className="text-3xl md:text-5xl">Quem atende você</h2>
           <p className="mt-4 max-w-md text-lg text-brand-100">
             A equipe da {company.name} trabalha na loja de {company.address.neighborhood} desde {company.foundingYear}:
             atendimento no balcão, técnicos de bancada e de visita.

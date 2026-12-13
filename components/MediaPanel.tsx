@@ -38,7 +38,7 @@ export function MediaPanel({
           <ApplianceIcon slug={icon} className="h-12 w-12 text-white" />
         </div>
         <div>
-          <p className="font-display text-3xl md:text-4xl">{title}</p>
+          <p className="text-3xl md:text-4xl">{title}</p>
           {items && items.length > 0 && (
             <ul className="mt-3 flex flex-wrap gap-2">
               {items.map((i) => (

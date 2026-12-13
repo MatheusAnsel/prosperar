@@ -4,14 +4,19 @@ import { company, brandLabel } from "@/lib/company";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Archivo variável (pesos e larguras, subset latin, OFL), servida localmente.
-// Títulos em largura estreita: cara de letreiro de loja e placa de eletrodoméstico.
-const archivo = localFont({
-  src: "./fonts/archivo-latin-variable.woff2",
-  weight: "100 900",
-  variable: "--font-archivo",
+// Fontes servidas localmente (OFL): build sem rede e sem request a terceiros.
+// Manrope nos títulos, Inter no corpo.
+const display = localFont({
+  src: "./fonts/manrope-latin-wght.woff2",
+  weight: "200 800",
+  variable: "--font-display",
   display: "swap",
-  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
+});
+const body = localFont({
+  src: "./fonts/inter-latin-wght.woff2",
+  weight: "100 900",
+  variable: "--font-body",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -35,7 +40,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={archivo.variable}>
+    <html lang="pt-BR" className={`${display.variable} ${body.variable}`}>
       <body className="font-sans">{children}</body>
     </html>
   );

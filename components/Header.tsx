@@ -15,7 +15,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link href="/" className="flex flex-col leading-tight">
-          <span className="font-display text-xl whitespace-nowrap text-brand-900 sm:text-2xl">{company.name}</span>
+          <span className="text-xl whitespace-nowrap text-brand-900 sm:text-2xl">{company.name}</span>
           <span className="hidden text-xs text-slate-600 sm:block">{brandLabel}</span>
         </Link>
         <nav aria-label="Principal" className="hidden items-center gap-5 text-sm font-medium text-slate-700 lg:flex">

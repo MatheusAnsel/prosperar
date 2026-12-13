@@ -11,7 +11,7 @@ export function PhoneLink({
   showIcon?: boolean;
 }) {
   return (
-    <a href={phoneHref(phone)} data-track="phone_click" className={`inline-flex items-center gap-1.5 ${className}`}>
+    <a href={phoneHref(phone)} data-track="phone_click" className={`inline-flex items-center gap-2 ${className}`}>
       {showIcon && <PhoneIcon className="h-4 w-4" />}
       {phone}
     </a>

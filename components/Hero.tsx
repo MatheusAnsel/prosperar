@@ -12,7 +12,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 pt-10 pb-12 md:grid-cols-[1.05fr_1fr] md:items-center md:gap-12 md:py-16">
         <div>
           <p className="inline-block rounded-sm bg-tag px-2.5 py-1 text-sm font-bold text-brand-900">{brandLabel}</p>
-          <h1 className="font-display mt-5 text-[2.6rem] md:text-7xl">{homeH1}</h1>
+          <h1 className="mt-5 text-[2.6rem] md:text-7xl">{homeH1}</h1>
           <p className="mt-5 max-w-xl text-lg text-brand-100">
             Geladeira, freezer, máquina de lavar, lava e seca, micro-ondas e ar-condicionado. Traga o aparelho na loja
             em {company.address.neighborhood} ou peça a visita técnica. Você aprova o orçamento antes do conserto.

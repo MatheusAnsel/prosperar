@@ -43,7 +43,7 @@ export default function PecasPage() {
       <Breadcrumbs items={[{ name: "Peças originais", path }]} />
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-8 md:grid-cols-2 md:py-12">
         <div>
-          <h1 className="font-display text-4xl text-brand-900 md:text-6xl">Peças originais Electrolux no Rio de Janeiro</h1>
+          <h1 className="h1-fluid text-navy">Peças originais Electrolux no Rio de Janeiro</h1>
           <p className="mt-4 text-lg text-slate-700">
             Placas eletrônicas, sensores, termostatos, resistências, borrachas de porta, bombas de drenagem, válvulas e
             outras peças para geladeira, freezer, máquina de lavar, lava e seca e micro-ondas.

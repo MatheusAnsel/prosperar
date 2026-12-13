@@ -19,7 +19,7 @@ export default function PrivacidadePage() {
     <>
       <Breadcrumbs items={[{ name: "Política de privacidade", path }]} />
       <article className="mx-auto max-w-3xl px-4 pt-8 pb-16 text-slate-700 md:pt-12 md:pb-20 [&_h2]:mt-8 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-brand-900 [&_li]:mt-1 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-5">
-        <h1 className="font-display text-4xl text-brand-900 md:text-5xl">Política de privacidade</h1>
+        <h1 className="h1-fluid text-navy">Política de privacidade</h1>
         <p>Última atualização: {updatedAt}.</p>
 
         <h2>1. Quem é o controlador</h2>

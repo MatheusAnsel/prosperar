@@ -14,7 +14,7 @@ export function ServiceGrid({ exclude }: { exclude?: string }) {
               <ApplianceIcon slug={s.slug} className="h-8 w-8" />
             </span>
             <span className="min-w-0 flex-1">
-              <span className="font-display block text-2xl text-brand-900 group-hover:text-brand-700">{s.serviceType}</span>
+              <span className="block text-2xl text-brand-900 group-hover:text-brand-700">{s.serviceType}</span>
               <span className="mt-1 block text-slate-600">{s.summary}</span>
             </span>
             <svg viewBox="0 0 24 24" aria-hidden="true" className="mt-2 h-5 w-5 shrink-0 text-brand-700" fill="none" stroke="currentColor" strokeWidth={2.2}>
