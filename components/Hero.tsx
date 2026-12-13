@@ -33,7 +33,7 @@ export function Hero() {
               height={800}
               priority
               sizes="(min-width: 1152px) 448px, (min-width: 768px) 40vw, 100vw"
-              className="aspect-[4/3] w-full rounded-[20px] object-cover shadow-[0_24px_48px_-16px_rgb(0_0_0/0.5)] md:aspect-[4/5]"
+              className="aspect-[4/3] w-full rounded-[20px] object-cover shadow-[0_24px_48px_-16px_rgb(0_0_0/0.5)]"
             />
             <figcaption className="absolute right-4 -bottom-8 left-4 flex gap-3 rounded-xl bg-white p-4 text-sm text-navy shadow-[var(--shadow-soft)] md:right-auto md:-left-8 md:w-72">
               <MapPin aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-primary" />

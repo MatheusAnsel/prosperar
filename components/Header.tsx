@@ -20,11 +20,11 @@ export function Header() {
         </Link>
         <nav aria-label="Principal" className="hidden items-center gap-5 text-sm font-medium text-slate-700 lg:flex">
           <details className="group relative">
-            <summary className="cursor-pointer list-none hover:text-brand-700">Serviços</summary>
-            <ul className="absolute left-0 top-8 w-64 rounded-lg border border-slate-200 bg-white p-2 shadow-lg">
+            <summary className="inline-flex min-h-11 cursor-pointer list-none items-center hover:text-primary">Serviços</summary>
+            <ul className="absolute left-0 top-11 w-64 rounded-lg border border-slate-200 bg-white p-2 shadow-lg">
               {services.map((s) => (
                 <li key={s.slug}>
-                  <Link href={`/servicos/${s.slug}`} className="block rounded px-3 py-2 hover:bg-brand-50">
+                  <Link href={`/servicos/${s.slug}`} className="flex min-h-11 items-center rounded-md px-3 hover:bg-surface">
                     {s.name}
                   </Link>
                 </li>
@@ -32,7 +32,7 @@ export function Header() {
             </ul>
           </details>
           {links.map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-brand-700">
+            <Link key={l.href} href={l.href} className="inline-flex min-h-11 items-center hover:text-primary">
               {l.label}
             </Link>
           ))}

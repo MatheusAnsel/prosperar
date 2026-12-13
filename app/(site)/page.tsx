@@ -77,7 +77,7 @@ export default function HomePage() {
               Produto Electrolux dentro da garantia deve ter o chamado aberto pelo canal oficial da Electrolux. Fora da
               garantia, o orçamento é direto com a gente.
             </p>
-            <Link href="/garantia-electrolux" className="mt-4 inline-block font-semibold text-brand-700 underline">
+            <Link href="/garantia-electrolux" className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">
               Como acionar a garantia
             </Link>
           </div>
