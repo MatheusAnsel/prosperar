@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { services, getService } from "@/content/services";
@@ -12,6 +11,7 @@ import { PhoneLink } from "@/components/PhoneLink";
 import { ServiceGrid } from "@/components/ServiceGrid";
 import { JsonLd } from "@/components/JsonLd";
 import { CheckIcon } from "@/components/icons";
+import { MediaPanel } from "@/components/MediaPanel";
 import { brandLabel } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
 import { serviceSchema } from "@/lib/schema";
@@ -54,14 +54,12 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
             <PhoneLink className="justify-center rounded-lg border border-brand-700 px-5 py-3 font-semibold text-brand-700 hover:bg-brand-50" />
           </div>
         </div>
-        <Image
-          src={service.image.src}
-          alt={service.image.alt}
-          width={1200}
-          height={800}
+        <MediaPanel
+          photo={service.photo}
+          icon={service.slug}
+          title={service.serviceType}
+          items={service.symptoms.slice(0, 3).map((s) => s.title)}
           priority
-          sizes="(min-width: 1152px) 544px, (min-width: 768px) 50vw, 100vw"
-          className="rounded-xl"
         />
       </section>
 

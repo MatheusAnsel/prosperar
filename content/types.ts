@@ -17,7 +17,8 @@ export type Service = {
   /** Observação opcional (ex.: garantia, segurança). */
   note?: string;
   faq: Faq[];
-  image: { src: string; alt: string };
+  /** Foto real do serviço. Sem foto, a página usa a ilustração. */
+  photo?: { src: string; alt: string };
 };
 
 export type Neighborhood = {

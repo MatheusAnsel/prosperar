@@ -33,5 +33,6 @@ export const microOndas: Service = {
     { question: "Preciso levar o micro-ondas até a loja?", answer: "Micro-ondas normalmente é consertado na bancada da loja, que tem os equipamentos de teste. Consulte a disponibilidade de visita para o seu caso." },
     { question: "Micro-ondas de embutir também?", answer: "Sim. Informe o modelo no pedido de orçamento para combinarmos a retirada." },
   ],
-  image: { src: "/images/servico-micro-ondas.jpg", alt: "Micro-ondas na bancada de conserto da Prosperar Refrigeração" },
+  // Foto real: descomente quando o arquivo existir em public/images (1200x800).
+  // photo: { src: "/images/servico-micro-ondas.jpg", alt: "Micro-ondas na bancada de conserto da Prosperar Refrigeração" },
 };

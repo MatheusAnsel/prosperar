@@ -9,6 +9,8 @@ import { AreaMap } from "@/components/AreaMap";
 import { Testimonials } from "@/components/Testimonials";
 import { FAQ } from "@/components/FAQ";
 import { CtaBand } from "@/components/CtaBand";
+import { TrustBar } from "@/components/TrustBar";
+import { HowItWorks } from "@/components/HowItWorks";
 import { company, brandLabel } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
 import type { Faq } from "@/content/types";
@@ -47,6 +49,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <TrustBar />
       <Section
         id="servicos"
         title="Serviços"
@@ -58,7 +61,11 @@ export default function HomePage() {
         </p>
       </Section>
 
-      <Section title="Marcas" tone="muted">
+      <Section title="Como funciona" tone="muted">
+        <HowItWorks />
+      </Section>
+
+      <Section title="Marcas">
         <div className="grid gap-6 md:grid-cols-2">
           <BrandStrip />
           <div className="rounded-xl border border-slate-200 bg-white p-6">
@@ -74,17 +81,17 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section title={`Por que a ${company.name}`}>
+      <Section title={`Por que a ${company.name}`} tone="muted">
         <Differentials />
       </Section>
 
-      <Section id="area-atendida" title="Área atendida" tone="muted">
+      <Section id="area-atendida" title="Área atendida">
         <AreaMap />
       </Section>
 
       <Testimonials />
 
-      <Section title="Perguntas frequentes">
+      <Section title="Perguntas frequentes" tone="muted">
         <FAQ items={faq} />
       </Section>
 

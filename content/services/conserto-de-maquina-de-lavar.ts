@@ -33,5 +33,6 @@ export const maquinaDeLavar: Service = {
     { question: "Vale consertar ou trocar a máquina?", answer: "A maioria dos defeitos comuns, como bomba, atuador e válvula, tem conserto bem mais barato que um aparelho novo. Depois do diagnóstico explicamos as opções." },
     { question: "O conserto é feito em casa?", answer: "A maior parte dos reparos é feita no local. Reparos em placa podem precisar de bancada." },
   ],
-  image: { src: "/images/servico-maquina-de-lavar.jpg", alt: "Máquina de lavar aberta para conserto na Prosperar Refrigeração" },
+  // Foto real: descomente quando o arquivo existir em public/images (1200x800).
+  // photo: { src: "/images/servico-maquina-de-lavar.jpg", alt: "Máquina de lavar aberta para conserto na Prosperar Refrigeração" },
 };

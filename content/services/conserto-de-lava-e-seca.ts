@@ -32,5 +32,6 @@ export const lavaESeca: Service = {
     { question: "A porta travou com roupa dentro. O que faço?", answer: "Desligue a máquina, espere alguns minutos e tente de novo. Se continuar travada ou com água, não force a porta e peça a visita." },
     { question: "Atendem lava e seca na garantia?", answer: "Produto na garantia de fábrica deve ser atendido pelo canal oficial da Electrolux. Fora da garantia, o orçamento é direto com a Prosperar." },
   ],
-  image: { src: "/images/servico-lava-e-seca.jpg", alt: "Lava e seca de abertura frontal em manutenção" },
+  // Foto real: descomente quando o arquivo existir em public/images (1200x800).
+  // photo: { src: "/images/servico-lava-e-seca.jpg", alt: "Lava e seca de abertura frontal em manutenção" },
 };

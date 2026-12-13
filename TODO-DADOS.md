@@ -29,11 +29,11 @@ Procure no código com: `grep -rn "\[PREENCHER\]\|\[CONFIRMAR\]" lib content app
 - [ ] Uma página por bairro confirmado, com conteúdo próprio: distância da loja, prazo de visita, referências locais. Modelo em `content/neighborhoods/_exemplo.ts.example`.
 
 ## Fotos (public/images)
-Placeholders gerados por `scripts/placeholders.mjs`. Substituir pelos arquivos reais com o mesmo nome, 1200x800 (3:2), JPG:
-- [ ] loja-fachada.jpg (também usada no schema e no hero)
-- [ ] equipe.jpg
-- [ ] servico-*.jpg (6 fotos, uma por serviço)
-- [ ] pecas-balcao.jpg
+Sem foto, o site mostra uma arte gráfica no lugar (nada de placeholder visível). Para cada foto real (JPG 1200x800, 3:2):
+- [ ] Fachada: `public/images/loja-fachada.jpg` e `photos.storefront` em `lib/company.ts` (também vai para o schema)
+- [ ] Equipe: `public/images/equipe.jpg` e `photos.team`
+- [ ] Balcão de peças: `public/images/pecas-balcao.jpg` e `photos.parts`
+- [ ] Serviços: `public/images/servico-<slug>.jpg` e descomentar `photo` em `content/services/<slug>.ts`
 
 ## Validação
 - [ ] NAP do site idêntico ao do Google Business Profile (nome, endereço, telefone, caractere por caractere).

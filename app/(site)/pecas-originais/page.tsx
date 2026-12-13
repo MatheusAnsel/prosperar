@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Section } from "@/components/Section";
 import { FAQ } from "@/components/FAQ";
@@ -8,6 +7,7 @@ import { company, fullAddress } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
 import type { Faq } from "@/content/types";
 import { PartForm } from "@/components/forms/PartForm";
+import { MediaPanel } from "@/components/MediaPanel";
 
 const path = "/pecas-originais";
 
@@ -56,14 +56,12 @@ export default function PecasPage() {
             <CtaWhatsApp origin={path} subject="peça original" label="Consultar peça no WhatsApp" />
           </div>
         </div>
-        <Image
-          src="/images/pecas-balcao.jpg"
-          alt={`Balcão de peças originais da ${company.name}`}
-          width={1200}
-          height={800}
+        <MediaPanel
+          photo={company.photos.parts ? { src: company.photos.parts, alt: `Balcão de peças originais da ${company.name}` } : null}
+          icon="pecas"
+          title="Peças originais Electrolux"
+          items={["Placas", "Sensores", "Borrachas", "Bombas", "Resistências"]}
           priority
-          sizes="(min-width: 1152px) 544px, (min-width: 768px) 50vw, 100vw"
-          className="rounded-xl"
         />
       </section>
 

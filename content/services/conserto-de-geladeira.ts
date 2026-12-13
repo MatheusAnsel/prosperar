@@ -36,5 +36,6 @@ export const geladeira: Service = {
     { question: "Minha geladeira ainda está na garantia Electrolux. O que faço?", answer: "Produto dentro da garantia de fábrica deve ser atendido pelo canal oficial da Electrolux. Veja o passo a passo na nossa página sobre garantia." },
     { question: "Quanto custa o conserto?", answer: "O valor depende do defeito e da peça. Por isso fazemos o diagnóstico e passamos o orçamento antes de qualquer serviço." },
   ],
-  image: { src: "/images/servico-geladeira.jpg", alt: "Técnico da Prosperar Refrigeração fazendo manutenção em geladeira" },
+  // Foto real: descomente quando o arquivo existir em public/images (1200x800).
+  // photo: { src: "/images/servico-geladeira.jpg", alt: "Técnico da Prosperar Refrigeração fazendo manutenção em geladeira" },
 };

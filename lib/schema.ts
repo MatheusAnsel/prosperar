@@ -17,7 +17,7 @@ export function localBusinessSchema(): Record<string, unknown> {
     url: siteUrl,
     telephone: phoneE164(company.phones[0]),
     ...(company.email ? { email: company.email } : {}),
-    image: absoluteUrl("/images/loja-fachada.jpg"),
+    image: absoluteUrl(company.photos.storefront ?? "/opengraph-image"),
     foundingDate: company.foundingDate,
     taxID: company.cnpj,
     priceRange: "$$",

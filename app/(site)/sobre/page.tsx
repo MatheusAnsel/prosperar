@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Section } from "@/components/Section";
 import { Differentials } from "@/components/Differentials";
 import { CtaBand } from "@/components/CtaBand";
 import { company, brandLabel, fullAddress } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
+import { MediaPanel } from "@/components/MediaPanel";
 
 const path = "/sobre";
 
@@ -34,14 +34,12 @@ export default function SobrePage() {
             {/* [PREENCHER] História da empresa, fundadores, equipe técnica, certificações. */}
           </div>
         </div>
-        <Image
-          src="/images/equipe.jpg"
-          alt={`Equipe da ${company.name}`}
-          width={1200}
-          height={800}
+        <MediaPanel
+          photo={company.photos.team ? { src: company.photos.team, alt: `Equipe da ${company.name}` } : null}
+          icon="default"
+          title={`Desde ${company.foundingYear} em ${company.address.neighborhood}`}
+          items={["Loja física", "Na loja ou em domicílio", brandLabel]}
           priority
-          sizes="(min-width: 1152px) 544px, (min-width: 768px) 50vw, 100vw"
-          className="rounded-xl"
         />
       </section>
 

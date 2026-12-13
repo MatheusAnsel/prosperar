@@ -120,6 +120,16 @@ export const company = {
     },
   ],
 
+  /**
+   * [PREENCHER] Fotos reais em public/images (JPG 1200x800). null = o site usa a arte gráfica no lugar.
+   * Nada de imagens do Google ou do fabricante.
+   */
+  photos: {
+    storefront: null as string | null, // ex.: "/images/loja-fachada.jpg"
+    team: null as string | null, // ex.: "/images/equipe.jpg"
+    parts: null as string | null, // ex.: "/images/pecas-balcao.jpg"
+  },
+
   /** Depoimentos reais apenas. Array vazio = seção escondida. Não invente. */
   testimonials: [] as Testimonial[],
 } as const;

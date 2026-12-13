@@ -32,5 +32,6 @@ export const freezer: Service = {
     { question: "Posso deixar o freezer ligado até a visita?", answer: "Se ele desarma o disjuntor, solta cheiro de queimado ou faz barulho anormal, desligue da tomada. Nos outros casos, mantenha a porta fechada para conservar o frio." },
     { question: "Quanto tempo demora o conserto?", answer: "Troca de termostato e relé costuma ser resolvida na visita. Recarga de gás e troca de compressor dependem da peça e são informadas no orçamento." },
   ],
-  image: { src: "/images/servico-freezer.jpg", alt: "Freezer horizontal em manutenção na Prosperar Refrigeração" },
+  // Foto real: descomente quando o arquivo existir em public/images (1200x800).
+  // photo: { src: "/images/servico-freezer.jpg", alt: "Freezer horizontal em manutenção na Prosperar Refrigeração" },
 };

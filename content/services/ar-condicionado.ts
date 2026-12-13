@@ -33,5 +33,6 @@ export const arCondicionado: Service = {
     { question: "Vocês fazem a instalação completa?", answer: "Sim, incluindo suporte, tubulação e dreno. Para o orçamento, informe a potência (BTUs) do aparelho e a distância entre a evaporadora e a condensadora." },
     { question: "Atendem ar-condicionado de outras marcas?", answer: "Informe a marca e o modelo no pedido de orçamento para confirmarmos o atendimento." },
   ],
-  image: { src: "/images/servico-ar-condicionado.jpg", alt: "Técnico fazendo limpeza de ar-condicionado split" },
+  // Foto real: descomente quando o arquivo existir em public/images (1200x800).
+  // photo: { src: "/images/servico-ar-condicionado.jpg", alt: "Técnico fazendo limpeza de ar-condicionado split" },
 };
