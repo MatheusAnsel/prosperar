@@ -12,14 +12,14 @@ export function MapEmbed() {
       <iframe
         title={`Mapa: localização da ${company.name}`}
         src={`https://www.google.com/maps?q=${mapsQuery}&output=embed`}
-        className="aspect-[4/3] w-full rounded-xl border-0"
+        className="aspect-[4/3] w-full rounded-[var(--radius-lg)] border-0"
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
       />
     );
   }
   return (
-    <div className="relative flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 overflow-hidden rounded-xl border border-slate-200 bg-brand-50 bg-[linear-gradient(to_right,rgb(15_23_42/0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgb(15_23_42/0.06)_1px,transparent_1px)] bg-[size:32px_32px] p-6 text-center">
+    <div className="relative flex aspect-[4/3] w-full flex-col items-center justify-center gap-3 overflow-hidden rounded-[var(--radius-lg)] border border-line bg-surface bg-[linear-gradient(to_right,rgb(15_23_42/0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgb(15_23_42/0.06)_1px,transparent_1px)] bg-[size:32px_32px] p-6 text-center">
       <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-700 text-white shadow-md">
         <PinIcon className="h-6 w-6" />
       </span>
@@ -29,7 +29,7 @@ export function MapEmbed() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="rounded-lg bg-brand-700 px-4 py-2 font-semibold text-white hover:bg-brand-800"
+          className="btn bg-primary text-white hover:bg-primary-hover"
         >
           Ver mapa
         </button>
@@ -37,7 +37,7 @@ export function MapEmbed() {
           href={`https://www.google.com/maps/search/?api=1&query=${mapsQuery}`}
           target="_blank"
           rel="noopener"
-          className="rounded-lg border border-brand-700 bg-white px-4 py-2 font-semibold text-brand-700 hover:bg-brand-50"
+          className="btn btn-ghost"
         >
           Abrir rota no Google Maps
         </a>
