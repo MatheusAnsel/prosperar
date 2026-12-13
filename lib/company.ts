@@ -38,8 +38,13 @@ export const company = {
    */
   isAuthorized: true,
 
+  /**
+   * Endereço conforme o Google Business Profile (12/12/2026): "R. Lucas Rodrigues, 18 - loja".
+   * O Google exibe "R." para "Rua". O CNPJ registra "Loja A": se a loja for mesmo a "A",
+   * corrija primeiro no perfil do Google e depois aqui, para os dois seguirem iguais.
+   */
   address: {
-    street: "Rua Lucas Rodrigues, 18, Loja A",
+    street: "Rua Lucas Rodrigues, 18 - Loja",
     neighborhood: "Parada de Lucas",
     city: "Rio de Janeiro",
     state: "RJ",
@@ -47,42 +52,52 @@ export const company = {
     country: "BR",
   },
 
-  /** [PREENCHER] Coordenadas exatas da loja (copiar do Google Maps). null = fora do schema. */
-  geo: null as null | { latitude: number; longitude: number },
+  /** Coordenadas do pino no Google Maps (confirmado em 12/12/2026). */
+  geo: { latitude: -22.8177615, longitude: -43.3013222 } as null | { latitude: number; longitude: number },
 
-  /** [CONFIRMAR] Os dois números ainda atendem? Primeiro da lista é o principal. */
-  phones: ["(21) 3193-1221", "(21) 4104-3626"],
+  /**
+   * Primeiro da lista é o principal (schema, OG, contato) e é o telefone do perfil do Google.
+   * (21) 3193-1221 confirmado no Instagram oficial e nas artes da empresa (12/12/2026).
+   * (21) 4104-3626 só aparece no letreiro antigo da fachada: fora até a empresa confirmar.
+   */
+  phones: ["(21) 96651-8055", "(21) 3193-1221"],
 
-  /** [PREENCHER] Somente dígitos com DDI e DDD, ex.: "5521999999999". Vazio = CTAs levam ao formulário. */
-  whatsapp: "",
+  /** WhatsApp do Instagram oficial (wa.me/5521966518055) e do perfil do Google. */
+  whatsapp: "5521966518055",
 
   /** [PREENCHER] E-mail público de contato (também usado na política de privacidade). */
   email: "",
 
-  /** [PREENCHER] Horário de funcionamento. Vazio = não aparece no site nem no schema. */
-  openingHours: [] as OpeningHours[],
+  /** Horário do perfil do Google (12/12/2026). Sábado e domingo fechado. */
+  openingHours: [
+    { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "17:00" },
+  ] as OpeningHours[],
   /** Texto exibido no rodapé/contato enquanto o horário não for preenchido. */
   openingHoursFallback: "Consulte o horário pelo telefone",
 
   social: {
-    /** [PREENCHER] URL completa. */
-    instagram: "",
+    /** Link oficial, o mesmo do perfil do Google. */
+    instagram: "https://www.instagram.com/prosperarrefrigeracaos/",
     /** [PREENCHER] URL completa. */
     facebook: "",
   },
 
-  /** [PREENCHER] Link do perfil no Google (Google Business Profile / Maps). */
-  googleBusinessProfileUrl: "",
-  /** [PREENCHER] Link curto de avaliação (g.page/r/.../review). Usado no QR code de pedido de avaliação. */
-  googleReviewUrl: "",
+  /** Perfil no Google Maps (CID do Google Business Profile). */
+  googleBusinessProfileUrl: "https://maps.google.com/?cid=14925887328517250949",
+  /**
+   * Link de avaliação pelo Place ID (ChIJNbEntzJ7mQARhV_GzXFnI88). Funciona como o g.page/r/.../review;
+   * o link curto só aparece no painel do dono do perfil. Usado no QR code de pedido de avaliação.
+   */
+  googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJNbEntzJ7mQARhV_GzXFnI88",
 
   brands: {
     primary: "Electrolux",
     /**
-     * [CONFIRMAR] Outras marcas atendidas (só conserto, não autorizada).
-     * Candidatas: "Brastemp", "Consul". Deixe vazio até confirmar.
+     * Outras marcas atendidas. Brastemp e Consul: o dono publicou no perfil do Google (03/08/2026)
+     * que a loja passou a atender as duas, como autorizada, com venda de peças.
+     * O site cita só "também consertamos" até a autorização Whirlpool ser confirmada por escrito.
      */
-    others: [] as string[],
+    others: ["Brastemp", "Consul"] as string[],
   },
 
   /** Atende na loja e em domicílio. */
@@ -107,7 +122,7 @@ export const company = {
     },
     {
       title: "Loja física em Parada de Lucas",
-      text: "Você sabe onde nos encontrar: Rua Lucas Rodrigues, 18, Loja A.",
+      text: "Você sabe onde nos encontrar: Rua Lucas Rodrigues, 18, em Parada de Lucas.",
     },
     {
       title: "Na loja ou em domicílio",
