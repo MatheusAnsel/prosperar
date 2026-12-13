@@ -1,0 +1,17 @@
+// Modelo. Renomeie para <slug>.ts, preencha com dados REAIS e importe em index.ts.
+import type { Neighborhood } from "../types";
+
+export const vilaDaPenha: Neighborhood = {
+  slug: "vila-da-penha",
+  name: "Vila da Penha",
+  title: "Conserto de geladeira na Vila da Penha",
+  description: "Assistência técnica para geladeira, máquina de lavar e ar-condicionado na Vila da Penha. Loja a X km, em Parada de Lucas.",
+  h1: "Conserto de geladeira e assistência técnica na Vila da Penha",
+  distanceFromStore: "[PREENCHER] ex.: 6 km, cerca de 15 minutos de carro",
+  visitTime: "[PREENCHER] ex.: visita em até 1 dia útil",
+  localReferences: ["[PREENCHER] ruas, praças e pontos conhecidos atendidos"],
+  body: [
+    "[PREENCHER] Texto próprio do bairro: perfil dos imóveis (casas, prédios), atendimentos frequentes, como chegar até a loja.",
+  ],
+  faq: [{ question: "[PREENCHER]", answer: "[PREENCHER]" }],
+};
